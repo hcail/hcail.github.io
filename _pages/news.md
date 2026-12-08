@@ -11,6 +11,19 @@ horizontal: false
 <h2>2026</h2>
 <ul>
 <li>
+  <p>[<b>Dec. 2026</b>] Our lab is presenting four papers and co-facilitating two workshops at
+  <a href="https://colloquium-2026.cochrane.org/">Cochrane Colloquium 2026</a>, Kraków, Poland (December 2026).
+  See the <a href="https://programme.cochrane2026.myeventapp.com/">full programme</a>. :sparkles: :smile:</p>
+  <ul>
+    <li>Oral: Can artificial intelligence support risk of bias appraisal? Agreement with expert human judgements</li>
+    <li>Poster: Artificial intelligence to support relationship-centred care in health services: rapid review</li>
+    <li>Poster: Family experiences after sudden and unexpected child death across cultures: a systematic review</li>
+    <li>Poster: Care pathways after sudden child death: a scoping review of cross-sector components</li>
+    <li>Workshop: Rethinking systematic reviews of research priority setting: PROFS, meta-priorities, and Delphi consensus</li>
+    <li>Workshop: Designing AI-assisted priority setting for living evidence: a hands-on methods lab using Global Research Agenda outputs</li>
+  </ul>
+</li>
+<li>
   <p>[<b>Oct. 2026</b>] Our paper was presented at
   <a href="https://assets26.sigaccess.org/">ASSETS'26</a>, Porto, Portugal (October 2026). :sparkles: :smile:
 </p>
