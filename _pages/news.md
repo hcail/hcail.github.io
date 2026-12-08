@@ -27,6 +27,7 @@ horizontal: false
   <p>[<b>Oct. 2026</b>] Our paper was presented at
   <a href="https://assets26.sigaccess.org/">ASSETS'26</a>, Porto, Portugal (October 2026). :sparkles: :smile:
 </p>
+</li>
 <li><p>[<b>Sep. 2026</b>] We are pleased to welcome Jamie Luckhaus to HCAIL
 as a visiting researcher. :sparkles: :smile:</p>
 </li>
